@@ -1242,6 +1242,55 @@ footer {
     gap: 2rem;
 }
 
+/* Support notice banner (full width, above the contact form) */
+.support-notice-wrap {
+    max-width: 1400px;
+    margin: 0 auto 2rem;
+    padding: 0 5%;
+}
+
+.support-notice {
+    padding: 1rem 1.5rem;
+    background: rgba(0, 217, 255, 0.06);
+    border: 1px solid rgba(0, 217, 255, 0.15);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    color: var(--light-grey);
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.support-notice-label {
+    display: inline-block;
+    margin-right: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 3px;
+    background: var(--accent);
+    color: var(--dark);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    vertical-align: middle;
+}
+
+.support-notice a,
+.support-notice a:visited {
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.support-notice a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .support-notice-wrap { padding: 0 1.25rem; }
+}
+
 .contact-intro {
     color: var(--light-grey);
     font-size: 1.05rem;
