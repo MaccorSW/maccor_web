@@ -232,10 +232,14 @@
             iframe.setAttribute('frameborder', '0');
             iframe.setAttribute('title', 'Ticket Creation');
             iframe.setAttribute('scrolling', 'no');
-            iframe.setAttribute('allowtransparency', 'true');
             iframe.setAttribute('allowfullscreen', 'true');
             iframe.src = 'https://freeagent.network/webform/maccor/ticket_creation';
-            iframe.style.cssText = 'width: 100%; height: 540px; border: none;';
+            // The FreeAgent form uses dark text, so give it a light background
+            // instead of letting the dark page show through.
+            iframe.style.cssText = 'width: 100%; height: 540px; border: none; display: block; background: #ffffff;';
+            container.style.background = '#ffffff';
+            container.style.borderRadius = '10px';
+            container.style.padding = '1rem';
             container.appendChild(iframe);
             if (gate) { gate.style.display = 'none'; }
         }
